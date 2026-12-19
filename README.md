@@ -4,7 +4,7 @@
 
 Продолжение ДЗ № 6 ([hh-lakehouse](https://github.com/seichikk/hh-lakehouse)): разбираю, как Spark выполняет расчёт пар навыков из витрины `gold.skill_stacks`. Решение лежит в ноутбуке [pairs_plan.ipynb](pairs_plan.ipynb): код расчёта, физический план до и после запуска, скриншоты графов стадий из Spark UI и ответы на пять вопросов.
 
-**Скринкаст:** ссылка появится здесь.
+**Скринкаст:** [скачать видео](https://github.com/seichikk/hh-spark/releases/download/screencast/screencast.mp4), 5 минут, 26 МБ.
 
 ## Что где лежит
 
